@@ -3,7 +3,7 @@
 
 export const siteConfig = {
   name: "Garcia's Seafood Grille & Fish Market",
-  tagline: "Miami's Family-Run Seafood Grille & Fish Market",
+  tagline: "Three Generations on the Miami River",
   industry: "fast-food" as const, // reusing the restaurant template architecture
   domain: "https://garciasmiami-demo.com",
   description:
